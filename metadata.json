@@ -1,0 +1,6 @@
+{
+  "name": "TrustVault",
+  "description": "Secure Document Sharing System with role-based authorization, private file storage, and an append-only audit trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
